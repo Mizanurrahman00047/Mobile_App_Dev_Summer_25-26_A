@@ -1,5 +1,5 @@
 
-import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { StyleSheet, Text, View } from "react-native";
 import { Student } from "../data/students";
  
 interface StudentDetailProps {
